@@ -1,6 +1,6 @@
 Welcome to the Deep-Learning wiki!
 
-
+http://caffe2.ai/
 
 http://artificialbrain.xyz/deep-learning-from-a-to-z/
 
@@ -11,13 +11,11 @@ https://kiennguyenstuff.wordpress.com/page/2/
 
 http://course.fast.ai/lessons/aws.html
 
-
 http://sci-hub.io/
 
 http://web.stanford.edu/class/cs20si/lectures/slides_02.pdf
 
 http://web.stanford.edu/class/cs20si/syllabus.html
-
 
 https://www.coursera.org/learn/ml-classification
 
@@ -37,9 +35,7 @@ https://medium.freecodecamp.com/370-free-online-programming-computer-science-cou
 
 https://cloud.google.com/blog/big-data/2017/01/learn-tensorflow-and-deep-learning-without-a-phd
 
-
 https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/
-
 
 https://github.com/BinRoot/TensorFlow-Book?utm_content=buffer3f3de&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 https://medium.mybridge.co/top-ten-machine-learning-articles-for-the-past-month-9c1202351144#.pcuepzfek
@@ -48,7 +44,6 @@ https://www.oreilly.com/learning/hello-tensorflow
 
 https://www.udacity.com/course/deep-learning--ud730
 
-On Thu, Aug 4, 2016 at 7:20 PM, Quach Ngoc Tu <quachngoctu@gmail.com> wrote:
 https://codingsec.net/2016/04/books-artificial/
 
 https://automatetheboringstuff.com
